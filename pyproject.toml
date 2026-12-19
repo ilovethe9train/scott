@@ -1,15 +1,11 @@
 [project]
-name = "randomdex-fnaf"
-version = "10.0.0"
-description = "Event-logic reconstruction for a button-driven FNAF 1 experience for BallsDex"
-requires-python = ">=3.10"
-dependencies = ["discord.py>=2.3"]
+name = "ballsdex-fnaf"
+version = "1.0.0"
+description = "FNAF 1 recreation for BallsDex"
+requires-python = ">=3.14"
+dependencies = [
+    "Pillow>=10.0.0"
+]
 
-[tool.setuptools]
-include-package-data = true
-
-[tool.setuptools.packages.find]
-where = ["."]
-
-[tool.setuptools.package-data]
-fnaf = ["assets/original_export/resources/*", "assets/original_export/src/*", "assets/original_export/*", "assets/reverse_engineering/*"]
+[tool.ballsdex]
+package = "fnaf"
