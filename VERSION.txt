@@ -1,4 +1,0 @@
-BallsDex FNAF v10.0
-Event-logic reconstruction pass.
-This overlay intentionally does not duplicate the supplied game's copyrighted assets.
-Merge it into the existing extra/fnaf folder to preserve the user's local assets.
